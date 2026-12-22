@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minha Rotina</title>
+<meta name="description" content="O que treinar hoje, sem cobrança.">
+<meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11151f" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="view"></main>
+<nav aria-label="Telas">
+  <button data-a="tab" data-v="hoje">Hoje</button>
+  <button data-a="tab" data-v="semana">Semana</button>
+  <button data-a="tab" data-v="ajustes">Ajustes</button>
+</nav>
+<div id="toast" role="status"></div>
+<dialog id="sheet"></dialog>
+<input id="file" type="file" accept="application/json,.json" hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>
